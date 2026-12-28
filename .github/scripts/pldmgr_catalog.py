@@ -18,6 +18,7 @@ import re
 import sys
 
 ELF_NAME = "vi-patch.elf"
+DISPLAY_NAME = "VI-Patch (FW 14.23)"
 ICON_KEY = "vi-patch"
 MAX_ICON_URI = 12288  # Payload Manager limit for one icon data URI
 
@@ -55,12 +56,12 @@ def main():
 
     gh = f"https://github.com/{a.repo}"
     catalog = {
-        "name": "VI-Patch",
+        "name": DISPLAY_NAME,
         "icons_url": "icons.json",
         "payloads": [
             {
-                "id": "vi-patch",
-                "name": "VI-Patch",
+                "id": "vi-patch-fw1423",
+                "name": DISPLAY_NAME,
                 "filename": ELF_NAME,
                 "url": f"{gh}/releases/download/{a.tag}/{ELF_NAME}",
                 "version": a.tag,
@@ -68,8 +69,8 @@ def main():
                 "checksum": sha256(a.elf),
                 "category": "Games",
                 "author": a.repo.split("/")[0],
-                "description": "Patches for Grand Theft Auto VI. "
-                "Load it before you start the game.",
+                "description": "ZiZc3's VI-Patch for Grand Theft Auto VI, "
+                "rebuilt for PS5 firmware 14.23.",
                 "details_url": f"https://raw.githubusercontent.com/{a.repo}/{a.tag}/README.md",
                 "source": gh,
                 "icon_key": ICON_KEY,

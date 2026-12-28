@@ -1,7 +1,7 @@
-<h1 align="center">VI-Patch</h1>
+<h1 align="center">VI-Patch · PS5 FW 14.23</h1>
 
 <p align="center">
-  <strong>Patches for Grand Theft Auto VI PS5.</strong><br>
+  <strong>Grand Theft Auto VI · VI-Patch v1.9.5 for PS5 firmware 14.23</strong>
 </p>
 
 <p align="center">
@@ -12,7 +12,11 @@
 
 ---
 
-VI-Patch is a set of patches for Grand Theft Auto VI. Use them with [PS Patch System](https://github.com/illusionyy/ps-patch-system), or with the **VI-Patch Payload**.
+This fork packages a **PS5 firmware 14.23** build of [ZiZc3's VI-Patch](https://github.com/ZiZc3/VI-Patch). The firmware label applies to the bundled `vi-patch.elf`. The game patches are unchanged.
+
+**[Latest release](https://github.com/alexohotnikov/VI-Patch/releases/latest)** · [Download vi-patch.elf](https://github.com/alexohotnikov/VI-Patch/releases/latest/download/vi-patch.elf) · [Payload Manager setup](#payload-manager)
+
+The build was tested on **PPSA38500 01.002.001** with firmware **14.23**. Upstream also lists game version **01.002.002**. That combination is unverified in this fork.
 
 ---
 
@@ -166,14 +170,14 @@ You need a PS5 with **[PS Patch System](https://github.com/illusionyy/ps-patch-s
 
 ### Payload Manager
 
-Install and update the payload from **[PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager)**:
+The catalog and the entry in [PS5 Payload Manager](https://github.com/itsPLK/ps5-payload-manager) both display **VI-Patch (FW 14.23)**.
 
-1. Go to **Settings** → **Manage Sources** → **Add Source**.
+1. In **Settings**, enable multiple sources and open **Manage Sources** → **Add Source**.
 2. Paste this URL and press **Add**:
    ```
-   https://github.com/ZiZc3/VI-Patch/releases/latest/download/payloads.json
+   https://github.com/alexohotnikov/VI-Patch/releases/latest/download/payloads.json
    ```
-3. Install **VI-Patch** from the **Get Payloads** category. New versions show up as updates.
+3. Refresh the catalog and select **VI-Patch (FW 14.23)**. Other sources can show a separate **VI-Patch** entry for the same upstream version.
 
 > [!IMPORTANT]
 > The patches are made for game version **01.002.001** and **01.002.002** only.
